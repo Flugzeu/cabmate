@@ -1,6 +1,6 @@
 {
- "version": "1.67",
- "url": "https://github.com/Flugzeu/cabmate/releases/download/v1.67/RailoX-CabMate-Setup-1.67.exe",
- "sha256": "4bac95555af598763b88e13c18a49e35173455d539343245da28347be34abd29",
- "notes": "The instructor desk shows the map and the timetable of the driver. The Meldungen fit who is on the line. Lindau - Bludenz is complete in both directions."
+ "version": "1.69",
+ "url": "https://github.com/Flugzeu/cabmate/releases/download/v1.69/RailoX-CabMate-Setup-1.69.exe",
+ "sha256": "779769964cbf75078bdffa9e2937c08ff29ec50df50ab076dc7dbe7373db3dcb",
+ "notes": "Correct train position in TSW, and a time mode where the train runs along the timetable. Instructor desk: write a digital Befehl and check the Standort, send the Abfahrauftrag, Zuglauf, Zuginfo and Nachrichten of the driver, La, sim time, your own name, and a warning when the connection is lost. Transportleitung with its own Meldungen, asks about delays. PZB Zwangsbremsung: new reason, and 500 Hz in front of or behind the signal. Leipzig - Dessau timetable fixed."
 }
