@@ -1,6 +1,6 @@
 {
- "version": "1.64",
- "url": "https://github.com/Flugzeu/cabmate/releases/download/v1.64/RailoX-CabMate-Setup-1.64.exe",
- "sha256": "aa97a239a3ff85019bf95357d097ccb57958312caecef9a189645ea8e0440e96",
- "notes": "New instructor desk: call the driver as Fdl, BZ, ZF, KiN, Rangierer or Gleisarbeiter, with Meldungen and your own text, and trigger faults. Install guide with pictures. The TSW timetable mod now works on a new PC."
+ "version": "1.66",
+ "url": "https://github.com/Flugzeu/cabmate/releases/download/v1.66/RailoX-CabMate-Setup-1.66.exe",
+ "sha256": "1f4b64868b316f118b6fbca5af33f474f1a4b45148e5dcf639a5fc7f71c01cdc",
+ "notes": "Every call the driver makes rings at the instructor desk. The desk calls by itself when you press Say, has a dark mode, and a friend as instructor means no random calls or faults. The usual Meldungen are back in his calls. Tf is spoken correctly. The yellow help panel folds in on all devices."
 }
