@@ -8,12 +8,57 @@ Digital timetable, GSM-R radio, smartphone and lever control for **Train Sim Wor
 
 ![Digital timetable](images/tt.png)
 
-## Install (Windows 10 or 11)
-1. Download **RailoX-CabMate-Setup-1.63.exe** from the link above and run it.
-2. If Windows warns about an unknown publisher: **More info**, then **Run anyway**.
-3. For Train Sim World, leave the tick at the timetable mod: the installer finds the game and sets up UE4SS and the mod.
+[Install](#install-windows-10-or-11) · [Train Sim World: UE4SS](#train-sim-world-ue4ss-and-the-timetable-mod) · [Instructor desk](#instructor-desk) · [Manuals](#manuals) · [Deutsch](#deutsch)
 
-Everything is in this one file, also the voices and the timetables. No account is needed.
+## Install (Windows 10 or 11)
+Everything is in one file, also the voices, the timetables and UE4SS. You need no account, no administrator rights and no other download.
+
+**1.** Close Train Sim World, download **RailoX-CabMate-Setup-1.64.exe** and run it.
+
+**2.** Windows may warn about an unknown publisher. Click **More info**, then **Run anyway**.
+
+<img src="images/smartscreen.png" width="720" alt="Windows warning: More info, then Run anyway">
+
+**3.** Click **Next** twice. Keep the suggested folder.
+
+<img src="images/inst1.png" width="400" alt="Welcome page"> <img src="images/inst2.png" width="400" alt="Install location">
+
+**4.** For Train Sim World leave the tick at the timetable mod, then click **Install**. Without Train Sim World leave the box empty.
+
+<img src="images/inst3.png" width="400" alt="Timetable mod page"> <img src="images/inst5.png" width="400" alt="Set up your simulator">
+
+**5.** Click **Finish**. At the first start Windows asks about port 8765: **Yes** if you want the timetable on an iPad or phone.
+
+![CabMate after the start](images/main.png)
+
+**6.** Train Sim World only: in Steam, right-click the game, **Properties**, **General**, **Launch Options**: type `-HTTPAPI` and start the game once. The levers and live data need it.
+
+## Train Sim World: UE4SS and the timetable mod
+Train Sim World does not hand out the stops and times of a service. A small mod reads them. **[UE4SS](https://github.com/UE4SS-RE/RE-UE4SS)** is the free loader that runs it. Both come with CabMate. They only add files (green), no game file is changed:
+
+<img src="images/folder.png" width="720" alt="Files in the Win64 folder">
+
+- **With the installer:** step 4 above. If the game was not found, click **Browse…**. In Steam you find the folder with a right-click on the game, **Manage**, **Browse local files**.
+- **Later, in CabMate:** close the game, then **Settings**, **Train Sim World 7**, **Install**.
+
+![Settings, Train Sim World 7](images/settings-tsw.png)
+
+- **By hand:** copy `dwmapi.dll` and the folder `ue4ss` from `%LOCALAPPDATA%\RailoX CabMate\ue4ss-install` into the folder with `TrainSimWorld.exe`. If you already use UE4SS, copy only `ue4ss\Mods\AxisBridgeTimetable` into your `Mods` folder.
+
+**Check:** start a service from the timetable. The Timetable tab shows its stops and times. If not, `ue4ss\UE4SS.log` in the game folder should have these lines:
+
+<img src="images/uelog.png" width="720" alt="UE4SS.log">
+
+No `UE4SS.log` at all: `dwmapi.dll` is missing or a virus scanner removed it. Install again and allow the file.
+
+**After a game update the game crashes at start, or you want to remove it:** delete `dwmapi.dll` and the folder `ue4ss` from the game folder. Everything else in CabMate keeps working.
+
+## Instructor desk
+Call a friend who drives, as Fahrdienstleiter, Betriebszentrale, Zugführer, KiN, Rangierer or Gleisarbeiter, and trigger faults on their train. It also works alone. **Instructor**, **I drive: show my key**: the driver gives the key to the friend, who enters it on the same page. You both need version 1.64 or newer.
+
+![Instructor desk](images/desk.png)
+
+<img src="images/desk-phone.png" width="400" alt="Smartphone of the Zugführer"> <img src="images/desk-handset.png" width="400" alt="Handset of the Rangierer">
 
 ## Updates
 CabMate looks for a new version at every start and offers it in a blue bar. **Install now** does the rest; your settings stay.
@@ -23,8 +68,14 @@ CabMate looks for a new version at every start and offers it in a blue bar. **In
 
 ## Deutsch
 Digitaler Fahrplan, GSM-R, Smartphone und Hebelsteuerung für Train Sim World 7, Train Simulator Classic und Zusi 3.
-[Installer herunterladen](https://github.com/Flugzeu/cabmate/releases/latest), starten, fertig. Warnt Windows: **Weitere Informationen**, dann **Trotzdem ausführen**.
-Auf Deutsch umstellen: **Settings**, **Language**, **Deutsch**.
+
+1. Train Sim World schließen, [Installer herunterladen](https://github.com/Flugzeu/cabmate/releases/latest) und starten.
+2. Warnt Windows: **Weitere Informationen**, dann **Trotzdem ausführen**.
+3. Zweimal **Next**. Bei Train Sim World den Haken beim Fahrplan-Mod lassen, dann **Install**. UE4SS und der Mod sind schon dabei.
+4. In Steam bei den Startoptionen von Train Sim World `-HTTPAPI` eintragen und das Spiel einmal starten.
+5. Auf Deutsch umstellen: **Settings**, **Language**, **Deutsch**.
+
+Alle Schritte mit Bildern, auch UE4SS von Hand, stehen im [Handbuch](RailoX-CabMate-Handbuch-DE.pdf), Kapitel 2 und 4.
 
 ## Good to know
 For simulation only, not for real railway operation. RailoX CabMate is a fan project and is not connected to Deutsche Bahn, ÖBB, SBB, Dovetail Games or Zusi.

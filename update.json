@@ -1,6 +1,6 @@
 {
- "version": "1.63",
- "url": "https://github.com/Flugzeu/cabmate/releases/download/v1.63/RailoX-CabMate-Setup-1.63.exe",
- "sha256": "602db98ad4d8983d3e0bd523da2f47a79530aee25449245e41e816d3c1e39d53",
- "notes": "Updates work without a key once CabMate is public. The voices say Main correctly."
+ "version": "1.64",
+ "url": "https://github.com/Flugzeu/cabmate/releases/download/v1.64/RailoX-CabMate-Setup-1.64.exe",
+ "sha256": "aa97a239a3ff85019bf95357d097ccb57958312caecef9a189645ea8e0440e96",
+ "notes": "New instructor desk: call the driver as Fdl, BZ, ZF, KiN, Rangierer or Gleisarbeiter, with Meldungen and your own text, and trigger faults. Install guide with pictures. The TSW timetable mod now works on a new PC."
 }
