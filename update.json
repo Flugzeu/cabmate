@@ -1,6 +1,6 @@
 {
- "version": "1.66",
- "url": "https://github.com/Flugzeu/cabmate/releases/download/v1.66/RailoX-CabMate-Setup-1.66.exe",
- "sha256": "1f4b64868b316f118b6fbca5af33f474f1a4b45148e5dcf639a5fc7f71c01cdc",
- "notes": "Every call the driver makes rings at the instructor desk. The desk calls by itself when you press Say, has a dark mode, and a friend as instructor means no random calls or faults. The usual Meldungen are back in his calls. Tf is spoken correctly. The yellow help panel folds in on all devices."
+ "version": "1.67",
+ "url": "https://github.com/Flugzeu/cabmate/releases/download/v1.67/RailoX-CabMate-Setup-1.67.exe",
+ "sha256": "4bac95555af598763b88e13c18a49e35173455d539343245da28347be34abd29",
+ "notes": "The instructor desk shows the map and the timetable of the driver. The Meldungen fit who is on the line. Lindau - Bludenz is complete in both directions."
 }
