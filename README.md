@@ -6,6 +6,8 @@ Digital timetable, GSM-R radio, smartphone and lever control for **Train Sim Wor
 
 ### [Download the installer](https://github.com/Flugzeu/cabmate/releases/latest)
 
+**Videos:** [English](https://github.com/Flugzeu/cabmate/releases/download/v1.69/CabMate-Introduction-EN-v4.mp4) · [Deutsch](https://github.com/Flugzeu/cabmate/releases/download/v1.69/CabMate-Vorstellung-DE-v4.mp4)
+
 ![Digital timetable](images/tt.png)
 
 [Install](#install-windows-10-or-11) · [Train Sim World: UE4SS](#train-sim-world-ue4ss-and-the-timetable-mod) · [Instructor desk](#instructor-desk) · [Manuals](#manuals) · [Deutsch](#deutsch)
@@ -13,7 +15,7 @@ Digital timetable, GSM-R radio, smartphone and lever control for **Train Sim Wor
 ## Install (Windows 10 or 11)
 Everything is in one file, also the voices, the timetables and UE4SS. You need no account, no administrator rights and no other download.
 
-**1.** Close Train Sim World, download **RailoX-CabMate-Setup-1.69.exe** and run it.
+**1.** Close Train Sim World, download **RailoX-CabMate-Setup-1.70.exe** and run it.
 
 **2.** Windows may warn about an unknown publisher. Click **More info**, then **Run anyway**.
 
@@ -54,7 +56,7 @@ No `UE4SS.log` at all: `dwmapi.dll` is missing or a virus scanner removed it. In
 **After a game update the game crashes at start, or you want to remove it:** delete `dwmapi.dll` and the folder `ue4ss` from the game folder. Everything else in CabMate keeps working.
 
 ## Instructor desk
-Call a friend who drives, as Fahrdienstleiter, Betriebszentrale, Zugführer, KiN, Rangierer or Gleisarbeiter, and trigger faults on their train. It also works alone. **Instructor**, **I drive: show my key**: the driver gives the key to the friend, who enters it on the same page. You both need version 1.69 or newer.
+Call a friend who drives, as Fahrdienstleiter, Betriebszentrale, Zugführer, KiN, Rangierer or Gleisarbeiter, and trigger faults on their train. It also works alone. **Instructor**, **I drive: show my key**: the driver gives the key to the friend, who enters it on the same page. You both need version 1.70 or newer.
 
 ![Instructor desk](images/desk.png)
 

@@ -1,6 +1,6 @@
 {
- "version": "1.69",
- "url": "https://github.com/Flugzeu/cabmate/releases/download/v1.69/RailoX-CabMate-Setup-1.69.exe",
- "sha256": "779769964cbf75078bdffa9e2937c08ff29ec50df50ab076dc7dbe7373db3dcb",
- "notes": "Correct train position in TSW, and a time mode where the train runs along the timetable. Instructor desk: write a digital Befehl and check the Standort, send the Abfahrauftrag, Zuglauf, Zuginfo and Nachrichten of the driver, La, sim time, your own name, and a warning when the connection is lost. Transportleitung with its own Meldungen, asks about delays. PZB Zwangsbremsung: new reason, and 500 Hz in front of or behind the signal. Leipzig - Dessau timetable fixed."
+ "version": "1.70",
+ "url": "https://github.com/Flugzeu/cabmate/releases/download/v1.70/RailoX-CabMate-Setup-1.70.exe",
+ "sha256": "6cfb77da3428d1ca6ba6887c9ee3761b23c95ba9ff4d839f7825cf096836dbc2",
+ "notes": "The link to a friend needs far fewer messages, and CabMate says when the free server has no more for today. The instructor desk can do everything without a friend too. Zf or KiN is chosen at the top of the Instructor tab, and the instructor can set it from the desk. New signal box icon, Ww has the number 1351."
 }
