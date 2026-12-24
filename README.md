@@ -10,7 +10,7 @@ Digital timetable, GSM-R radio, smartphone and lever control for **Train Sim Wor
 
 ![Digital timetable](images/tt.png)
 
-[Install](#install-windows-10-or-11) · [Train Sim World: UE4SS](#train-sim-world-ue4ss-and-the-timetable-mod) · [Instructor desk](#instructor-desk) · [Manuals](#manuals) · [Deutsch](#deutsch)
+[Install](#install-windows-10-or-11) · [Train Sim World: UE4SS](#train-sim-world-ue4ss-and-the-timetable-mod) · [Instructor desk](#instructor-desk) · [Manuals](#manuals) · [Changelog](CHANGELOG.md) · [Deutsch](#deutsch)
 
 ## Install (Windows 10 or 11)
 Everything is in one file, also the voices, the timetables and UE4SS. You need no account, no administrator rights and no other download.
