@@ -1,6 +1,6 @@
 {
- "version": "1.70",
- "url": "https://github.com/Flugzeu/cabmate/releases/download/v1.70/RailoX-CabMate-Setup-1.70.exe",
- "sha256": "6cfb77da3428d1ca6ba6887c9ee3761b23c95ba9ff4d839f7825cf096836dbc2",
- "notes": "The link to a friend needs far fewer messages, and CabMate says when the free server has no more for today. The instructor desk can do everything without a friend too. Zf or KiN is chosen at the top of the Instructor tab, and the instructor can set it from the desk. New signal box icon, Ww has the number 1351."
+ "version": "1.71",
+ "url": "https://github.com/Flugzeu/cabmate/releases/download/v1.71/RailoX-CabMate-Setup-1.71.exe",
+ "sha256": "5846132029a1c3f5c8e58b4cb85719a1530b1f0ed4be1b89352722501e6bf90b",
+ "notes": "Instructor desk tidied up: Standort in parts, names for instructor and driver, Meldungen and Befehle work without calling first, no second Hallo in a call, no spoken speed restrictions. Position in TSW no longer jumps. Time mode keeps running, tap the clock to stop it (red X), hold it for the satellite. Several timetables picked the wrong line or direction, that is fixed. Voices with less accent."
 }
