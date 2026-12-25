@@ -1,6 +1,6 @@
 {
- "version": "1.86",
- "url": "https://github.com/Flugzeu/cabmate/releases/download/v1.86/RailoX-CabMate-Setup-1.86.exe",
- "sha256": "775eeeb71695b033f4a202a7cd3748252c8c8053a3870fe64a442682e871312a",
- "notes": "The driver can send an own text in a call with an instructor. What the Fdl says is always repeated. Info cards for Heißläufer, feste Bremse and signal at halt. The La list shows the km of the timetable. On the web page, Halt and Heißläufer have their own line, and the page reloads itself after an update."
+ "version": "1.87",
+ "url": "https://github.com/Flugzeu/cabmate/releases/download/v1.87/RailoX-CabMate-Setup-1.87.exe",
+ "sha256": "0a5f16f45ae8a6b9f754cc4b57c02b624bb78161db79e588b05720fda36448ee",
+ "notes": "Feste Bremse has its own examination: kick against the Bremsklötze, or watch the display of the Scheibenbremse turn green. New Meldungen Bremsanzeige and Bremse untersucht. The answers of the Fdl stay open. Untersuchen on the web page runs without a delay. The pictures for the signal at halt appear on every tab. La from TSW at the right place."
 }

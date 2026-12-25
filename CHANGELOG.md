@@ -1,7 +1,17 @@
 # Changelog
 
-All versions from 23 December 2026, 11:00 (German time): **1.17 to 1.86**.
+All versions from 23 December 2026, 11:00 (German time): **1.17 to 1.87**.
 The newest version is always on the [release page](https://github.com/Flugzeu/cabmate/releases/latest).
+
+## 1.87
+- **Fdl-Pult: the answers stay open** after you have pressed one, so that you can send a second one. When the driver repeats, "Richtig" comes first and the answers from before stay behind it. They close when the call ends.
+- The Fahrdienstleiter always repeats, too: "Verstanden" is gone wherever "Ich wiederhole" is offered.
+- **Untersuchen on the web page** is drawn and measured by the browser itself, so the thermometer stays at your finger without a delay.
+- **Zwangsbremsung**: the yellow mark now says "PZB Zwangsbremsung, assist with Emergency Brake and Sand". The reason (500, 1000 or 2000 Hz) is on the info card.
+- **Feste Bremse has its own examination**, no thermometer any more. Choose the kind of brake at the whole train. **Klotzbremse**: kick against the Bremsklötze; they wobble when they are released. **Scheibenbremse**: the display at the car turns from red to green.
+- New Meldungen to the Fdl: **Bremsanzeige** (the display in the cab shows the brake released, nothing has to be examined) and **Bremse untersucht**.
+- **Signal at halt**: the pictures "Halt erwarten" and "Halt" appear on every tab, also over the radio and the smartphone. Before, they were only on the Timetable tab. When you stop earlier than 100 m before the signal, "Halt" appears there.
+- **La from TSW at the right place**: its km was fixed when TSW first named it, often at the departure and kilometres away. Now it is corrected until the train reaches it, and the way to it is read at the same moment as the position of the train.
 
 ## 1.86
 - **Own text for the driver**: in a call with an instructor, "Eigener Text" is always there, above the other Meldungen on the radio and also on the smartphone.
