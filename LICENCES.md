@@ -9,5 +9,6 @@
 | Train Sim World mod loader | [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS) | MIT |
 | Text recognition | [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) models, [RapidOcrNet](https://github.com/BobLd/RapidOcrNet) | Apache 2.0 |
 | PDF reading | [PDFium](https://pdfium.googlesource.com/pdfium/), PDFiumCore | BSD 3-Clause, Apache 2.0 |
+| Sound files | [NAudio](https://github.com/naudio/NAudio) | MIT |
 
 The data files are in `routes-seed.zip` in the CabMate folder after installing.

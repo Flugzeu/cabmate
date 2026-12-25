@@ -1,6 +1,6 @@
 {
- "version": "1.71",
- "url": "https://github.com/Flugzeu/cabmate/releases/download/v1.71/RailoX-CabMate-Setup-1.71.exe",
- "sha256": "5846132029a1c3f5c8e58b4cb85719a1530b1f0ed4be1b89352722501e6bf90b",
- "notes": "Instructor desk tidied up: Standort in parts, names for instructor and driver, Meldungen and Befehle work without calling first, no second Hallo in a call, no spoken speed restrictions. Position in TSW no longer jumps. Time mode keeps running, tap the clock to stop it (red X), hold it for the satellite. Several timetables picked the wrong line or direction, that is fixed. Voices with less accent."
+ "version": "1.82",
+ "url": "https://github.com/Flugzeu/cabmate/releases/download/v1.82/RailoX-CabMate-Setup-1.82.exe",
+ "sha256": "f31443a730c25b9e9c4ab94be6bc3344dc42a84261f5548f089af806f28bae64",
+ "notes": "Fdl-Pult: the schematic of 43 routes above the map, with a handle to resize. + Events in the head line puts a fault, call, SMS or Nothaltauftrag on the line, and it starts when the train runs past. Click on the track or a signal for the place and km. Zwangsbremsung 500, 1000 and 2000 Hz from the desk. Announcement editor for your own route sounds. iPad and phone keyboard no longer pushes the page up. Karlsruhe - Offenburg timetable. What you change with Edit is kept after an update."
 }

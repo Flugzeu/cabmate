@@ -1,10 +1,63 @@
 # Changelog
 
-All versions from 23 December 2026, 11:00, to 24 December 2026, 01:15 (German time): **1.17 to 1.71**.
+All versions from 23 December 2026, 11:00 (German time): **1.17 to 1.82**.
 The newest version is always on the [release page](https://github.com/Flugzeu/cabmate/releases/latest).
 
+## 1.82
+- **+ Events** is now in the head line of the Fdl-Pult, beside "Du bist: Fahrdienstleiter". It can be reached from every page and opens the schematic.
+
+## 1.81
+- **Fdl-Pult: schematic above, map below.** The handle between them gives one of them more room. The switch "Map | Schematic" stays in the Map tab.
+- **One picture per route** for both directions, 43 routes, named by their places. A train runs from left to right or from right to left. They are in the folder `schematics` beside CabMate; a picture you have reworked goes into `schematics\edited` with the same name and is shown instead.
+- **+ Events**: set a marker on the line and choose a fault, a Nothaltauftrag, a call, an SMS or crew on board. It is triggered when the train runs past it. Markers can be moved and deleted.
+- **Click on the line** (right mouse button): the stations before and after it, and the km. On a signal: its name and km.
+- Schematic: on some lines a track was missing between two stations, for example Aschaffenburg – Miltenberg. It is there now.
+
+## 1.80
+- **Announcement editor** in the Announcements tab: load the sound file of a whole route, mark or type where each announcement starts and ends, name it and save it. "Find next announcement" marks the next one by itself.
+- "Station Departure" plays 20 to 30 seconds after leaving that station, "Station Arrival" 45 to 60 seconds before reaching it. With a timetable loaded, its stops are offered as names.
+- Give the route a name, and load it again any time with **Own route**.
+- **iPad and phone**: the keyboard opens in front of the page and no longer pushes it up. What you type is shown just above the keyboard when it covers the field.
+
+## 1.79
+- **Schematic map, new drawing**: only level tracks and switches, and every switch ends on a track at both sides.
+- **Finished plans of all trained routes in Germany** come with CabMate. They are shown at once and without internet. Other lines are still worked out from OpenStreetMap data on the way.
+- The signals of the timetable have their names on the plan, each with a line from the signal to its description.
+
+## 1.78
+- **Schematic map**: "Map | Schematic" at the bottom left of the map, in the Map tab and on the Fdl-Pult. It shows the tracks as straight white lines like in a signal box, with switches, signals, track numbers and the train. The data come from OpenStreetMap, as in OpenRailwayMap, and stay on the PC for 60 days.
+- A Ril100 code shows the plan of that station, also without a train.
+
+## 1.77
+- **Zugführer an Bord** and **KiN an Bord** are now on the Haupt page of the Fdl-Pult, under the timetable.
+
+## 1.76
+- **New Zwangsbremsung icons** on the Störungen page of the instructor desk: a speedometer for 500 Hz, the pulled PZB lever for 1000 Hz and the signal at Halt for 2000 Hz, white like all the others.
+
+## 1.75
+- **Zwangsbremsung**: the yellow lamp 1000 Hz blinks beside the text until the PZB is freed.
+
+## 1.74
+- **Zwangsbremsung from the instructor**: 500, 1000 or 2000 Hz at the desk, and CabMate pulls the brake lever in the driver's sim to emergency. The levers do nothing until the train stands.
+- The driver sees the reason on yellow: Geschwindigkeitsüberschreitung, WT nicht zeitgerecht betätigt, or 2000 Hz Zwangsbremsung. When the train stands, a click on it is PZB Frei.
+
+## 1.73
+- **Karlsruhe – Offenburg**: the Fernbahn between Rastatt-Süd and Offenburg with signals and speeds, both directions. ICE and IC take it by themselves, RE and RB stay on the Rheintalbahn.
+- **RW** offers the way at the station where the ways split: Durmersheim or Ettlingen, Fernbahn or Rheintalbahn.
+- Karlsruhe Hbf – Durmersheim is complete, and the distance near Abzw Dammerstock is right (it was 1.5 km too long).
+
+## 1.72
+- **Edit mode**: what you change with Edit and Done is saved for good, also after an update.
+- **La**: the random ones are made once per line and stay the same for 24 hours. They no longer move.
+- **Position**: right km in Zusi timetables on lines with km jumps. In Train Simulator Classic the position keeps running between stations.
+- **Announcements** spoken from the timetable: after departure and before the next stop. Trigger external works at the same times.
+- **Zugbegleiter over GSM-R**: the key with the cap keeps the call on the radio, with the Meldungen and the ZubCall sound.
+- **Radio or phone**: ill passenger, Notbremse and BMA come over GSM-R, wheelchair and police by phone. CabMate accepts both ways every time.
+- The Gleisarbeiter is gone from the instructor desk.
+- New guide to the instructor mode in English and German, new route map, manual updated.
+
 ## Highlights
-- **Instructor desk**: a friend can be your Fdl, BZ, Zugführer, KiN, Rangierer or Gleisarbeiter, call you, trigger faults and write a digital Befehl. It works alone, too.
+- **Instructor desk**: a friend can be your Fdl, BZ, Zugführer, KiN or Rangierer, call you, trigger faults and write a digital Befehl. It works alone, too.
 - **Position and time mode**: more accurate in Train Sim World, and the timetable can run by the clock.
 - **Smartphone**: search, Zuginfo with Wagenreihung, Nachrichten, phone calls with the crew, own window.
 - **English and German**: the whole app in either language. The voices stay German, a bubble translates them.
