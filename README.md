@@ -15,7 +15,7 @@ Digital timetable, GSM-R radio, smartphone and lever control for **Train Sim Wor
 ## Install (Windows 10 or 11)
 Everything is in one file, also the voices, the timetables and UE4SS. You need no account, no administrator rights and no other download.
 
-**1.** Close Train Sim World, download **RailoX-CabMate-Setup-1.95.exe** and run it.
+**1.** Close Train Sim World, download **RailoX-CabMate-Setup-1.96.exe** and run it.
 
 **2.** Windows may warn about an unknown publisher. Click **More info**, then **Run anyway**.
 
@@ -56,7 +56,7 @@ No `UE4SS.log` at all: `dwmapi.dll` is missing or a virus scanner removed it. In
 **After a game update the game crashes at start, or you want to remove it:** delete `dwmapi.dll` and the folder `ue4ss` from the game folder. Everything else in CabMate keeps working.
 
 ## Instructor desk
-Call a friend who drives, as Fahrdienstleiter, Betriebszentrale, Zugführer, KiN or Rangierer, and trigger faults on their train. It also works alone. **Instructor**, **I drive: show my key**: the driver gives the key to the friend, who enters it on the same page. You both need version 1.95 or newer.
+Call a friend who drives, as Fahrdienstleiter, Betriebszentrale, Zugführer, KiN or Rangierer, and trigger faults on their train. It also works alone. **Instructor**, **I drive: show my key**: the driver gives the key to the friend, who enters it on the same page. You both need version 1.96 or newer.
 
 New to railways? Open **Drehbuch**, choose a train and press **Load**. The events then come by themselves and the desk tells you what to do and say.
 

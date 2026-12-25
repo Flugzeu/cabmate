@@ -1,7 +1,11 @@
 # Changelog
 
-All versions from 23 December 2026, 11:00 (German time): **1.17 to 1.95**.
+All versions from 23 December 2026, 11:00 (German time): **1.17 to 1.96**.
 The newest version is always on the [release page](https://github.com/Flugzeu/cabmate/releases/latest).
+
+## 1.96
+
+- **Zwangsbremsung**: the yellow mark says the reason again: "Geschwindigkeitsüberschreitung" (500 Hz), "WT nicht zeitgerecht betätigt" (1000 Hz) or "2000 Hz Zwangsbremsung". "PZB Zwangsbremsung, assist with Emergency Brake and Sand" is now on the info card.
 
 ## 1.95
 

@@ -1,6 +1,6 @@
 {
- "version": "1.95",
- "url": "https://github.com/Flugzeu/cabmate/releases/download/v1.95/RailoX-CabMate-Setup-1.95.exe",
- "sha256": "9f227cfb9ea74d16ac4b50d45525c8005561d9db1565ee71877d410374fcc015",
- "notes": "Meldungen: no horizontal scrollbar, a slim position mark and new icons. Documents: invert button at the front. Drehbücher: a defective magnet causes the Zwangsbremsung."
+ "version": "1.96",
+ "url": "https://github.com/Flugzeu/cabmate/releases/download/v1.96/RailoX-CabMate-Setup-1.96.exe",
+ "sha256": "f34d1521f537625c42478a85634d5b067dd20d735010779f355082d07cc25823",
+ "notes": "Zwangsbremsung: the yellow mark says the reason again, and what to do is on the info card."
 }
