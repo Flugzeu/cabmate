@@ -1,6 +1,6 @@
 {
- "version": "1.93",
- "url": "https://github.com/Flugzeu/cabmate/releases/download/v1.93/RailoX-CabMate-Setup-1.93.exe",
- "sha256": "4a80c02f176f8de117cee991c3835f977e4f18ba0356a62c09691a149c5f4bcc",
- "notes": "Drehbücher and demo mode: Zwangsbremsung 500 Hz instead of 1000 Hz."
+ "version": "1.94",
+ "url": "https://github.com/Flugzeu/cabmate/releases/download/v1.94/RailoX-CabMate-Setup-1.94.exe",
+ "sha256": "bfd5028fc576bacf1e5703ac55011a41408c641715e6f2283a969f02821f6937",
+ "notes": "Less space on the disk: a limit for the map tiles, and files that older versions unpacked in Temp are deleted."
 }

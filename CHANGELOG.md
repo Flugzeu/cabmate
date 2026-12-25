@@ -1,7 +1,12 @@
 # Changelog
 
-All versions from 23 December 2026, 11:00 (German time): **1.17 to 1.93**.
+All versions from 23 December 2026, 11:00 (German time): **1.17 to 1.94**.
 The newest version is always on the [release page](https://github.com/Flugzeu/cabmate/releases/latest).
+
+## 1.94
+
+- **Less space on the disk**: the map keeps at most 30 MB of downloaded tiles. The oldest ones go, and load again when you look there.
+- CabMate deletes the files that older versions have unpacked in the Temp folder. That can be more than 1 GB.
 
 ## 1.93
 
