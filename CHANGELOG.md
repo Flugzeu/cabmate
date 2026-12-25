@@ -1,7 +1,13 @@
 # Changelog
 
-All versions from 23 December 2026, 11:00 (German time): **1.17 to 1.87**.
+All versions from 23 December 2026, 11:00 (German time): **1.17 to 1.88**.
 The newest version is always on the [release page](https://github.com/Flugzeu/cabmate/releases/latest).
+
+## 1.88
+- **Two new lists on the Checkliste tab: Heißläufer and Feste Bremse.** The right one opens by itself with empty boxes when the train is reported. The one for the feste Bremse asks for the Bremsanzeige in the cab: with Ja only the report to the Fdl is left, with Nein the examination follows step by step. Both are on the web page too.
+- Fdl-Pult: the "Feste Bremse" button has the same icon as the orange mark at the top.
+- **Fdl-Pult: the reply menu stays until you hang up.** Every button keeps its place when the driver replies, new ones join behind, and the page you have open is not changed.
+- Untersuchen at the Scheibenbremse: the display shows only its two discs, without words.
 
 ## 1.87
 - **Fdl-Pult: the answers stay open** after you have pressed one, so that you can send a second one. When the driver repeats, "Richtig" comes first and the answers from before stay behind it. They close when the call ends.
