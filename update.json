@@ -1,6 +1,6 @@
 {
- "version": "1.89",
- "url": "https://github.com/Flugzeu/cabmate/releases/download/v1.89/RailoX-CabMate-Setup-1.89.exe",
- "sha256": "038c58bf860e4eeb736852eea802de215ed12396504113877b023542d825c9c7",
- "notes": "The instructor desk now runs in the browser. Settings, Tablet or browser access shows three links: timetable, smartphone and instructor desk. GSM-R pops out into its own window in the Windows app and is no longer on the web page."
+ "version": "1.90",
+ "url": "https://github.com/Flugzeu/cabmate/releases/download/v1.90/RailoX-CabMate-Setup-1.90.exe",
+ "sha256": "3c754800bd949339a24ecdf12260e8d7dd41d2e5703561396d32b713a709b6ca",
+ "notes": "Schematic: large stations are white boxes with their name, on all 43 German routes. The manual now explains the instructor mode, and the instructor manual has five new chapters."
 }

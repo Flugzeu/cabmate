@@ -1,7 +1,14 @@
 # Changelog
 
-All versions from 23 December 2026, 11:00 (German time): **1.17 to 1.89**.
+All versions from 23 December 2026, 11:00 (German time): **1.17 to 1.90**.
 The newest version is always on the [release page](https://github.com/Flugzeu/cabmate/releases/latest).
+
+## 1.90
+- **Schematic: large stations are white boxes** with the name of the station inside. This is for every station with more than 5 main tracks, or more than 7 with the sidings. The box reaches from one Einfahrsignal to the other; after it you see the tracks and signals again. New pictures for all 43 German routes, and the same for routes without a picture.
+- Your own pictures in `schematics\edited` still come first. They have the same size as before.
+- **Manual**: a new chapter shows what the instructor mode is and how to use it, together with the three browser links and what is new since 1.76. German and English.
+- **Instructor manual** with five new chapters: schematic and map, events along the line, signal at halt, Heißläufer and feste Bremse, and the desk in the browser. German and English.
+- English: "Anruf" and "An Bord" in the menu of the schematic are translated.
 
 ## 1.89
 - **Instructor desk in the browser**: the whole Fdl-Pult, smartphone and Handgerät on a laptop or tablet. The browser draws it itself, sharp at every size, and answers a click at once. With a finger: hold a place on the track for its menu, two fingers zoom the map. Sounds and voices stay on the PC.
