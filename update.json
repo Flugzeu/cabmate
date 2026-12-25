@@ -1,6 +1,6 @@
 {
- "version": "1.91",
- "url": "https://github.com/Flugzeu/cabmate/releases/download/v1.91/RailoX-CabMate-Setup-1.91.exe",
- "sha256": "21bb0805e069b7111850f2f3547785515fe57956209a2c55a9de8e50d080e2a0",
- "notes": "Drehbücher for the instructor: load a situation and the events come by themselves, with what to do and what to say. Documents: two PDFs side by side."
+ "version": "1.92",
+ "url": "https://github.com/Flugzeu/cabmate/releases/download/v1.92/RailoX-CabMate-Setup-1.92.exe",
+ "sha256": "321c289efa342b5748716966cf7fb364ba7a9ee15a13f90f602d884397d11c47",
+ "notes": "Demo mode: press the green call button at the instructor desk five times, and a train drives Köln - Aachen by itself. Drehbücher in dark and with links, invert colours for each side in Documents."
 }

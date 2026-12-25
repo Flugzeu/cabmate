@@ -1,7 +1,19 @@
 # Changelog
 
-All versions from 23 December 2026, 11:00 (German time): **1.17 to 1.91**.
+All versions from 23 December 2026, 11:00 (German time): **1.17 to 1.92**.
 The newest version is always on the [release page](https://github.com/Flugzeu/cabmate/releases/latest).
+
+## 1.92
+
+**Demo mode for the instructor**
+- Press the green call button of the instructor desk five times quickly: a train then drives Köln - Düren - Aachen by itself, on the PC and on the web. No simulator needed.
+- Its driver answers calls, repeats Meldungen, takes Befehle, stops at signals and reacts to every fault. The matching Drehbuch is loaded and tells you what to do.
+- Five more presses end the demo. Nothing of it reaches a real train.
+
+**Drehbücher and Documents**
+- Links in the Drehbücher: tap a situation to jump to it, or a Buchfahrplan page to open it on the other side.
+- The Drehbücher also in dark, German and English. All of them are now in docs > Drehbücher.
+- Side by side, each side has its own button to invert its colours.
 
 ## 1.91
 
