@@ -1,7 +1,22 @@
 # Changelog
 
-All versions from 23 December 2026, 11:00 (German time): **1.17 to 1.90**.
+All versions from 23 December 2026, 11:00 (German time): **1.17 to 1.91**.
 The newest version is always on the [release page](https://github.com/Flugzeu/cabmate/releases/latest).
+
+## 1.91
+
+**Drehbücher (scripts) for the instructor**
+- New page "Drehbuch" in the instructor desk, on the PC and on the web. Choose a train and press Load at a situation: the events then stand on the line and come by themselves when the train passes. Without Load everything stays as before.
+- Every step says what happens, what to do and what to say, in German and English. No railway knowledge needed. A Befehl can be prepared with one click.
+- Every step names the Buchfahrplan, the page and what to look at.
+- Four trains with two situations each: S8 and ICE Frankfurt - Wiesbaden, RE and ICE Frankfurt - Fulda. More routes will follow.
+- The Drehbücher as a PDF (German and English) and the Buchfahrplan Deutschland are now installed with CabMate.
+
+**Documents**
+- Two PDFs side by side, with a handle to choose which side is larger, and a button to swap the sides.
+- "Open" in the Drehbuch shows the script and the Buchfahrplan next to each other, on the right pages.
+- Red and blue were swapped in PDFs. Fixed.
+- The page no longer moves away when the window changes its size.
 
 ## 1.90
 - **Schematic: large stations are white boxes** with the name of the station inside. This is for every station with more than 5 main tracks, or more than 7 with the sidings. The box reaches from one Einfahrsignal to the other; after it you see the tracks and signals again. New pictures for all 43 German routes, and the same for routes without a picture.
