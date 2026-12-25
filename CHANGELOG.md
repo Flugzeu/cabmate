@@ -1,7 +1,21 @@
 # Changelog
 
-All versions from 23 December 2026, 11:00 (German time): **1.17 to 1.82**.
+All versions from 23 December 2026, 11:00 (German time): **1.17 to 1.84**.
 The newest version is always on the [release page](https://github.com/Flugzeu/cabmate/releases/latest).
+
+## 1.84
+- **One route stays one picture**: places in the timetable that the picture does not know, such as "Heilbronn Gbf Süd", no longer switch it to another drawing. The train and the events stay on it.
+- **Zwangsbremsung in the Fdl chat**: the replies that belong to it (repeat, Weiterfahrt, Befehl kommt …) stay in their place during the whole call, and after it until the train has been told to go on.
+- The Zwangsbremsung sound is the original recording again, without the noise filter.
+
+## 1.83
+- **Correct the position**: press "Position" above the timetable on the Fdl-Pult and click the row where the train really is. It runs on from there, and the simulator's own position takes over again as soon as it is right. Both sides need 1.83.
+- **Schematic: the train no longer stands still** where the line km jump, for example between Wiesbaden Hbf and Wiesbaden Ost. The distance to the next stop is right there too.
+- Aschaffenburg Hbf is no longer taken for Aschaffenburg Hochschule, and stations that TSW writes differently (Sued, Woerth) are found.
+- Stations with the same name elsewhere no longer end up in the wrong place on the map.
+- **Handle between the maps and the timetable**: drag it left or right to give one of them more room.
+- **Zwangsbremsung** (500, 1000 and 2000 Hz): the voice from the train now says it three times instead of the generated tone.
+- After a Zwangsbremsung the yellow text only says the reason. What to press is in the info card.
 
 ## 1.82
 - **+ Events** is now in the head line of the Fdl-Pult, beside "Du bist: Fahrdienstleiter". It can be reached from every page and opens the schematic.

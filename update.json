@@ -1,6 +1,6 @@
 {
- "version": "1.82",
- "url": "https://github.com/Flugzeu/cabmate/releases/download/v1.82/RailoX-CabMate-Setup-1.82.exe",
- "sha256": "f31443a730c25b9e9c4ab94be6bc3344dc42a84261f5548f089af806f28bae64",
- "notes": "Fdl-Pult: the schematic of 43 routes above the map, with a handle to resize. + Events in the head line puts a fault, call, SMS or Nothaltauftrag on the line, and it starts when the train runs past. Click on the track or a signal for the place and km. Zwangsbremsung 500, 1000 and 2000 Hz from the desk. Announcement editor for your own route sounds. iPad and phone keyboard no longer pushes the page up. Karlsruhe - Offenburg timetable. What you change with Edit is kept after an update."
+ "version": "1.84",
+ "url": "https://github.com/Flugzeu/cabmate/releases/download/v1.84/RailoX-CabMate-Setup-1.84.exe",
+ "sha256": "11e421d7f4c842ae55daef8d6f9111b0a977b7a1ca0533cd204bea4b21bf1ce3",
+ "notes": "One route stays one picture on the Fdl-Pult, the train and events stay on it. Correct the position of the train with the Position key. The train no longer stands still where the line km jump (Wiesbaden). Handle between maps and timetable. New Zwangsbremsung sound, and its replies stay in the Fdl chat. Aschaffenburg Hbf is found."
 }
