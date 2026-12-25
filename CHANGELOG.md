@@ -1,7 +1,14 @@
 # Changelog
 
-All versions from 23 December 2026, 11:00 (German time): **1.17 to 1.94**.
+All versions from 23 December 2026, 11:00 (German time): **1.17 to 1.95**.
 The newest version is always on the [release page](https://github.com/Flugzeu/cabmate/releases/latest).
+
+## 1.95
+
+- **Meldungen**: the list is as wide as its longest text, and the horizontal scrollbar is gone. A slim white mark shows the position instead of the vertical bar. You can drag it.
+- "Bremse untersucht" and "Bremsanzeige" have their own icons.
+- **Documents**: the button to invert the colours is at the front of the bar.
+- **Drehbücher**: the Zwangsbremsungen now come from a defective PZB magnet, never from a mistake of the driver.
 
 ## 1.94
 

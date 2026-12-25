@@ -1,6 +1,6 @@
 {
- "version": "1.94",
- "url": "https://github.com/Flugzeu/cabmate/releases/download/v1.94/RailoX-CabMate-Setup-1.94.exe",
- "sha256": "bfd5028fc576bacf1e5703ac55011a41408c641715e6f2283a969f02821f6937",
- "notes": "Less space on the disk: a limit for the map tiles, and files that older versions unpacked in Temp are deleted."
+ "version": "1.95",
+ "url": "https://github.com/Flugzeu/cabmate/releases/download/v1.95/RailoX-CabMate-Setup-1.95.exe",
+ "sha256": "9f227cfb9ea74d16ac4b50d45525c8005561d9db1565ee71877d410374fcc015",
+ "notes": "Meldungen: no horizontal scrollbar, a slim position mark and new icons. Documents: invert button at the front. Drehbücher: a defective magnet causes the Zwangsbremsung."
 }
