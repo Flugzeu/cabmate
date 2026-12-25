@@ -1,7 +1,11 @@
 # Changelog
 
-All versions from 23 December 2026, 11:00 (German time): **1.17 to 1.92**.
+All versions from 23 December 2026, 11:00 (German time): **1.17 to 1.93**.
 The newest version is always on the [release page](https://github.com/Flugzeu/cabmate/releases/latest).
+
+## 1.93
+
+- **Drehbücher and demo mode**: no Zwangsbremsung 1000 Hz any more. In its place comes one with 500 Hz, 250 m before the signal.
 
 ## 1.92
 

@@ -1,6 +1,6 @@
 {
- "version": "1.92",
- "url": "https://github.com/Flugzeu/cabmate/releases/download/v1.92/RailoX-CabMate-Setup-1.92.exe",
- "sha256": "321c289efa342b5748716966cf7fb364ba7a9ee15a13f90f602d884397d11c47",
- "notes": "Demo mode: press the green call button at the instructor desk five times, and a train drives Köln - Aachen by itself. Drehbücher in dark and with links, invert colours for each side in Documents."
+ "version": "1.93",
+ "url": "https://github.com/Flugzeu/cabmate/releases/download/v1.93/RailoX-CabMate-Setup-1.93.exe",
+ "sha256": "4a80c02f176f8de117cee991c3835f977e4f18ba0356a62c09691a149c5f4bcc",
+ "notes": "Drehbücher and demo mode: Zwangsbremsung 500 Hz instead of 1000 Hz."
 }
