@@ -1,7 +1,14 @@
 # Changelog
 
-All versions from 23 December 2026, 11:00 (German time): **1.17 to 1.88**.
+All versions from 23 December 2026, 11:00 (German time): **1.17 to 1.89**.
 The newest version is always on the [release page](https://github.com/Flugzeu/cabmate/releases/latest).
+
+## 1.89
+- **Instructor desk in the browser**: the whole Fdl-Pult, smartphone and Handgerät on a laptop or tablet. The browser draws it itself, sharp at every size, and answers a click at once. With a finger: hold a place on the track for its menu, two fingers zoom the map. Sounds and voices stay on the PC.
+- **Three links in Settings** under "Tablet or browser access" (before: iPad / browser access): Timetable, Smartphone and Instructor desk. Each device opens only its own app. The old addresses still work.
+- **GSM-R in its own window**: "Pop out" on the GSM-R tab, like the smartphone and the timetable. The window stays on top and remembers its place.
+- GSM-R is no longer on the web page; it runs in the Windows app.
+- English: "Radsatzlager" and "Wagen" on the examination page are translated.
 
 ## 1.88
 - **Two new lists on the Checkliste tab: Heißläufer and Feste Bremse.** The right one opens by itself with empty boxes when the train is reported. The one for the feste Bremse asks for the Bremsanzeige in the cab: with Ja only the report to the Fdl is left, with Nein the examination follows step by step. Both are on the web page too.

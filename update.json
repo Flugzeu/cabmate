@@ -1,6 +1,6 @@
 {
- "version": "1.88",
- "url": "https://github.com/Flugzeu/cabmate/releases/download/v1.88/RailoX-CabMate-Setup-1.88.exe",
- "sha256": "e9ce7d24442ce39a33fac3bb8e661301d15af47e1c0d138118fd4ee67208a347",
- "notes": "New checklists for Heißläufer and Feste Bremse; the right one opens by itself. Fdl-Pult: the reply menu stays until you hang up, and the Feste Bremse button has a new icon. The Bremsanzeige shows only its two discs."
+ "version": "1.89",
+ "url": "https://github.com/Flugzeu/cabmate/releases/download/v1.89/RailoX-CabMate-Setup-1.89.exe",
+ "sha256": "038c58bf860e4eeb736852eea802de215ed12396504113877b023542d825c9c7",
+ "notes": "The instructor desk now runs in the browser. Settings, Tablet or browser access shows three links: timetable, smartphone and instructor desk. GSM-R pops out into its own window in the Windows app and is no longer on the web page."
 }

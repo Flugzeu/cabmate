@@ -15,7 +15,7 @@ Digital timetable, GSM-R radio, smartphone and lever control for **Train Sim Wor
 ## Install (Windows 10 or 11)
 Everything is in one file, also the voices, the timetables and UE4SS. You need no account, no administrator rights and no other download.
 
-**1.** Close Train Sim World, download **RailoX-CabMate-Setup-1.88.exe** and run it.
+**1.** Close Train Sim World, download **RailoX-CabMate-Setup-1.89.exe** and run it.
 
 **2.** Windows may warn about an unknown publisher. Click **More info**, then **Run anyway**.
 
@@ -29,7 +29,7 @@ Everything is in one file, also the voices, the timetables and UE4SS. You need n
 
 <img src="images/inst3.png" width="400" alt="Timetable mod page"> <img src="images/inst5.png" width="400" alt="Set up your simulator">
 
-**5.** Click **Finish**. At the first start Windows asks about port 8765: **Yes** if you want the timetable on an iPad or phone.
+**5.** Click **Finish**. At the first start Windows asks about port 8765: **Yes** if you want CabMate on a tablet, phone or laptop. **Settings**, **Tablet or browser access** then shows three links: timetable, smartphone and instructor desk.
 
 ![CabMate after the start](images/main.png)
 
@@ -56,7 +56,7 @@ No `UE4SS.log` at all: `dwmapi.dll` is missing or a virus scanner removed it. In
 **After a game update the game crashes at start, or you want to remove it:** delete `dwmapi.dll` and the folder `ue4ss` from the game folder. Everything else in CabMate keeps working.
 
 ## Instructor desk
-Call a friend who drives, as Fahrdienstleiter, Betriebszentrale, Zugführer, KiN or Rangierer, and trigger faults on their train. It also works alone. **Instructor**, **I drive: show my key**: the driver gives the key to the friend, who enters it on the same page. You both need version 1.88 or newer.
+Call a friend who drives, as Fahrdienstleiter, Betriebszentrale, Zugführer, KiN or Rangierer, and trigger faults on their train. It also works alone. **Instructor**, **I drive: show my key**: the driver gives the key to the friend, who enters it on the same page. You both need version 1.89 or newer.
 
 ![Instructor desk](images/desk.png)
 
@@ -67,6 +67,8 @@ CabMate looks for a new version at every start and offers it in a blue bar. **In
 
 ## Manuals
 [English](RailoX-CabMate-Manual-EN.pdf) · [Deutsch](RailoX-CabMate-Handbuch-DE.pdf) · [Timetable symbols](AxisBridge-Timetable-Symbols.pdf)
+
+Instructor mode step by step: [English](RailoX-CabMate-Instructor-Mode-EN.pdf) · [Deutsch](RailoX-CabMate-Ausbilder-Modus-DE.pdf) · [Route map](RailoX-CabMate-Route-Map.pdf)
 
 ## Deutsch
 Digitaler Fahrplan, GSM-R, Smartphone und Hebelsteuerung für Train Sim World 7, Train Simulator Classic und Zusi 3.
