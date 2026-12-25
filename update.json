@@ -1,6 +1,6 @@
 {
- "version": "1.84",
- "url": "https://github.com/Flugzeu/cabmate/releases/download/v1.84/RailoX-CabMate-Setup-1.84.exe",
- "sha256": "11e421d7f4c842ae55daef8d6f9111b0a977b7a1ca0533cd204bea4b21bf1ce3",
- "notes": "One route stays one picture on the Fdl-Pult, the train and events stay on it. Correct the position of the train with the Position key. The train no longer stands still where the line km jump (Wiesbaden). Handle between maps and timetable. New Zwangsbremsung sound, and its replies stay in the Fdl chat. Aschaffenburg Hbf is found."
+ "version": "1.85",
+ "url": "https://github.com/Flugzeu/cabmate/releases/download/v1.85/RailoX-CabMate-Setup-1.85.exe",
+ "sha256": "7de281ebdadd73210b272d3f2510123e3bdca2273159516237ffcfeedca7c4b8",
+ "notes": "The Fahrdienstleiter can set a signal to Halt: red line in the timetable, Halt erwarten 1 km and Halt 100 m before it. A Befehl comes only when the train stands. Heißläufer and feste Bremse with Untersuchen: measure the Radsatzlager with the thermometer and report it. New sounds for Zwangsbremsung and Notbremse."
 }

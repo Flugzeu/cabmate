@@ -1,7 +1,16 @@
 # Changelog
 
-All versions from 23 December 2026, 11:00 (German time): **1.17 to 1.84**.
+All versions from 23 December 2026, 11:00 (German time): **1.17 to 1.85**.
 The newest version is always on the [release page](https://github.com/Flugzeu/cabmate/releases/latest).
+
+## 1.85
+- **Signal at halt**: the Fahrdienstleiter can set a signal at least 3 km ahead to Halt. It is a red line in the timetable. 1 km before it the picture "Halt erwarten" appears for 4 seconds, 100 m before it the picture "Halt". The simulator itself does not show it, so you stop there by yourself.
+- **Befehl only at a standstill**: while the train runs, the Fdl first calls and tells you where to halt. The Befehl comes when the train stands. Most Befehle still come at a planned stop.
+- **Heißläufer and feste Bremse**, from the instructor or at random (Instructor tab): the Fdl calls and names the Radsatz and the side. At the signal press **Untersuchen**: the train from the side, an arrow at the Radsatz, then the Drehgestell with a thermometer that you hold on the Radsatzlager.
+- New Meldung to the Fdl: **Zug untersucht**. He repeats it, and the signal is clear again.
+- **Fdl-Pult**: right click on a signal of the schematic to set it to Halt, new keys "Signal auf Halt", "Heißläufer" and "Feste Bremse" under Störungen, a red strip with the key "Fahrt", and a Befehl written while the train runs waits until it stands. Both sides need 1.85.
+- All of it works on the iPad, too.
+- New sounds for the Zwangsbremsung and the Notbremse.
 
 ## 1.84
 - **One route stays one picture**: places in the timetable that the picture does not know, such as "Heilbronn Gbf Süd", no longer switch it to another drawing. The train and the events stay on it.
