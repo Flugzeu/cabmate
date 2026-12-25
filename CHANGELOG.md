@@ -1,7 +1,17 @@
 # Changelog
 
-All versions from 23 December 2026, 11:00 (German time): **1.17 to 1.85**.
+All versions from 23 December 2026, 11:00 (German time): **1.17 to 1.86**.
 The newest version is always on the [release page](https://github.com/Flugzeu/cabmate/releases/latest).
+
+## 1.86
+- **Own text for the driver**: in a call with an instructor, "Eigener Text" is always there, above the other Meldungen on the radio and also on the smartphone.
+- **What the Fdl says is always repeated**: "Verstanden." is no longer offered in its place.
+- **Info card for a HOA report** (Heißläufer, feste Bremse) and for a signal at halt: the yellow "i" shows the next step, on the PC and on the web page.
+- **La list with the km of the timetable**: on lines whose km count down or jump, such as Heilbronn – Stuttgart, the list showed the km from the start of the route.
+- A made-up La stands in the list as "La", like any other.
+- **Untersuchen**: a Radsatzlager that is warmer than it should be is light orange.
+- **Web page**: "Halt" and "Heißläufer" / Untersuchen have their own line under the header; on an upright iPad there was no room for them.
+- **Web page**: a page that was opened before an update loads itself again.
 
 ## 1.85
 - **Signal at halt**: the Fahrdienstleiter can set a signal at least 3 km ahead to Halt. It is a red line in the timetable. 1 km before it the picture "Halt erwarten" appears for 4 seconds, 100 m before it the picture "Halt". The simulator itself does not show it, so you stop there by yourself.

@@ -1,6 +1,6 @@
 {
- "version": "1.85",
- "url": "https://github.com/Flugzeu/cabmate/releases/download/v1.85/RailoX-CabMate-Setup-1.85.exe",
- "sha256": "7de281ebdadd73210b272d3f2510123e3bdca2273159516237ffcfeedca7c4b8",
- "notes": "The Fahrdienstleiter can set a signal to Halt: red line in the timetable, Halt erwarten 1 km and Halt 100 m before it. A Befehl comes only when the train stands. Heißläufer and feste Bremse with Untersuchen: measure the Radsatzlager with the thermometer and report it. New sounds for Zwangsbremsung and Notbremse."
+ "version": "1.86",
+ "url": "https://github.com/Flugzeu/cabmate/releases/download/v1.86/RailoX-CabMate-Setup-1.86.exe",
+ "sha256": "775eeeb71695b033f4a202a7cd3748252c8c8053a3870fe64a442682e871312a",
+ "notes": "The driver can send an own text in a call with an instructor. What the Fdl says is always repeated. Info cards for Heißläufer, feste Bremse and signal at halt. The La list shows the km of the timetable. On the web page, Halt and Heißläufer have their own line, and the page reloads itself after an update."
 }
