@@ -1,7 +1,21 @@
 # Changelog
 
-All versions from 23 December 2026, 11:00 (German time): **1.17 to 2.03**.
+All versions from 23 December 2026, 11:00 (German time): **1.17 to 2.04**.
 The newest version is always on the [release page](https://github.com/Flugzeu/cabmate/releases/latest).
+
+## 2.04
+
+- **Switch levers off**: every lever has its own switch in the Hardware tab, and "All levers" at the top switches all of them. A lever that is off moves nothing in the sim, for every loco, until you switch it on again. (Zusi 3 reads the levers itself, so the switches do not work there.)
+- **Scripts (Drehbücher)**: 150 scripts for 40 German routes, at least three for each and in both directions, where possible with a long-distance train. Choose the route first, then the train. No script needs a mistake of the driver: every fault comes by itself, for example a defective 500, 1000 or 2000 Hz magnet.
+- **A train ahead**: when you are too fast for the train in front, a field to the left of the clock says "Beharren" or "Rollen" with the speed, and PV, GV or FV for the kind of train. On the PC and on the web page.
+- **Speed column**: the speed that is valid now always stands at the lower left.
+- **Schematics**: the signs Bksig, Asig, Zsig and so on now point to a signal, and signals no longer cross each other. Your own pictures in `schematics\edited` stay.
+- **Announcements**: external announcements with or without a welcome.
+- **Radio**: MESA 23 with Anm and Abm, new symbols for the TRS 6000.
+- **Installation**: no .bat files any more. The timetable mod for Train Sim World is installed, switched off and switched on with buttons in the Settings. New: an installation guide (German and English), which the installer can open.
+- **Switzerland**: no Befehle, faults and instructor desk there, because we do not know the Swiss rules well enough. CabMate says so where you would look for them.
+- **Round buttons** everywhere.
+- **Documents**: manual and instructor guide brought up to date, the sources of the timetables as a PDF, a new README with many pictures.
 
 ## 2.03
 

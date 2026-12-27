@@ -1,6 +1,6 @@
 {
- "version": "2.03",
- "url": "https://github.com/Flugzeu/cabmate/releases/download/v2.03/RailoX-CabMate-Setup-2.03.exe",
- "sha256": "219dcd144c8aa41d7250ca602ba270138472cdadc3182925820135059da9658d",
- "notes": "Zwangsbremsung in Zusi at once, Karlsruhe start, new words for Wenden, Bahnhof spoken right, updates without a key."
+ "version": "2.04",
+ "url": "https://github.com/Flugzeu/cabmate/releases/download/v2.04/RailoX-CabMate-Setup-2.04.exe",
+ "sha256": "a07e78eacc254e773ef525efb556d96aa7e94cb12c56c87d403b6342c289914d",
+ "notes": "150 scripts for 40 routes, switches to turn levers off, train ahead with Beharren and Rollen, schematics put right, installation guide."
 }
