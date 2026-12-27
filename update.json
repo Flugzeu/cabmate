@@ -1,6 +1,6 @@
 {
- "version": "2.01",
- "url": "https://github.com/Flugzeu/cabmate/releases/download/v2.01/RailoX-CabMate-Setup-2.01.exe",
- "sha256": "66fe66d1d7cc20652cf17de0056f90b9e9eaca42c5735de4c56ed35458a709f1",
- "notes": "Own icon for Feste Bremse, the map shows the stops as points, Dresden and Stadt are spoken right."
+ "version": "2.03",
+ "url": "https://github.com/Flugzeu/cabmate/releases/download/v2.03/RailoX-CabMate-Setup-2.03.exe",
+ "sha256": "219dcd144c8aa41d7250ca602ba270138472cdadc3182925820135059da9658d",
+ "notes": "Zwangsbremsung in Zusi at once, Karlsruhe start, new words for Wenden, Bahnhof spoken right, updates without a key."
 }

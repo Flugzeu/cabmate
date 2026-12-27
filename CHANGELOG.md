@@ -1,7 +1,20 @@
 # Changelog
 
-All versions from 23 December 2026, 11:00 (German time): **1.17 to 2.01**.
+All versions from 23 December 2026, 11:00 (German time): **1.17 to 2.03**.
 The newest version is always on the [release page](https://github.com/Flugzeu/cabmate/releases/latest).
+
+## 2.03
+
+- **Zwangsbremsung in Zusi 3**: the brake now goes to emergency at once, together with the throttle. If the main brake pipe keeps its pressure, the other ways follow 0.4 seconds apart.
+- **Speech**: "Bahnhof" is spoken with a long "o", also in names such as Hauptbahnhof.
+- **Updates**: CabMate reads new versions straight from the public release page and needs no update key any more. A download that breaks off goes on where it stopped.
+- **Documents**: the instructor PDFs are up to date (scripts, demo mode, La boards, events on the map), and the route map shows all 43 lines.
+
+## 2.02
+
+- **Zwangsbremsung in Zusi 3**: CabMate now tries the ways to brake one after the other (Notaus and the brake valve, the valve at its other end, then the valve's keys) until the main brake pipe loses its pressure, and holds the one that works until the driver frees it. It does so without the lever page. The log says which way worked, or that none did.
+- **Timetable in Train Sim Classic**: a Quick Drive from Karlsruhe to Offenburg started in Forchheim when the last drive had ended in Offenburg. CabMate now looks for the start again when the new drive has loaded, and takes the line from Karlsruhe Hbf instead of the one from the freight yard.
+- **Lok key, Wenden**: new words: "Hallo, liegt im Führerraumwechsel. Das Fahrzeug ist störungsfrei." or a fault from the list or in your own words. "Führerbremsventil abgesperrt", "Direkte Bremse in Lösen" and "Federspeicherbremse angelegt" can be ticked; only what is ticked is said and repeated.
 
 ## 2.01
 
