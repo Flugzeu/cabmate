@@ -1,9 +1,13 @@
 # Changelog
 
-All versions from 23 December 2026, 11:00 (German time): **1.17 to 2.04**.
+All versions from 23 December 2026, 11:00 (German time): **1.17 to 2.06**.
 The newest version is always on the [release page](https://github.com/Flugzeu/cabmate/releases/latest).
 
-## 2.05 (not released yet)
+## 2.06
+
+- **Scripts:** the routes are sorted from A to Z and have a search field. It finds routes, trains and stations: "Lohr" finds Aschaffenburg – Gemünden, "Koln" and "Koeln" find Köln. On the tablet the list now follows the finger without a delay.
+
+## 2.05
 
 - **Instructor Mode:** "La in 2 km" is no longer offered on the desk and in its event menus. The button "La 2 km ahead" on the normal Instructor tab stays.
 - **Scripts:** the lists of routes and trains scroll with the wheel, a finger or the bar at the side. The arrow buttons are gone.
