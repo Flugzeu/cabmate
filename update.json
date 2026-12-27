@@ -1,6 +1,6 @@
 {
- "version": "2.06",
- "url": "https://github.com/Flugzeu/cabmate/releases/download/v2.06/RailoX-CabMate-Setup-2.06.exe",
- "sha256": "1b86cbb99be6ec8ba220971bee9f0a666bab0b573dafd65be2d5af3d47947344",
- "notes": "Zwangsbremsung in Zusi 3 brakes directly, Quick Drives in Train Sim Classic start at the right station, scripts with search and smooth scrolling on the tablet."
+ "version": "2.07",
+ "url": "https://github.com/Flugzeu/cabmate/releases/download/v2.07/RailoX-CabMate-Setup-2.07.exe",
+ "sha256": "f959576447a76fc0b8161b4bfd85cd9ed68bab342b1f3c0a1637a49a82c0aaa4",
+ "notes": "Zusi 3: the train can drive on after a Zwangsbremsung, also in the BR 450. Smoother script list on the tablet."
 }

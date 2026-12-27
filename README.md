@@ -45,7 +45,7 @@ The program can be set to English or German. The voices speak German, as on the 
 ## Install
 Everything is in one file: the program, the voices, the timetables, UE4SS and the mod. You need Windows 10 or 11, no account, no administrator rights and no other download. The [installation guide](RailoX-CabMate-Installation-EN.pdf) (12 pages) shows every step, and also what to do if something does not work.
 
-**1.** Close Train Sim World. Download **RailoX-CabMate-Setup-2.06.exe** from the [latest release](https://github.com/Flugzeu/cabmate/releases/latest) and start it.
+**1.** Close Train Sim World. Download **RailoX-CabMate-Setup-2.07.exe** from the [latest release](https://github.com/Flugzeu/cabmate/releases/latest) and start it.
 
 **2.** Windows may warn about an unknown publisher, because the installer has no paid signature. Click **More info**, then **Run anyway**.
 

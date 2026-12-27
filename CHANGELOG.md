@@ -1,7 +1,12 @@
 # Changelog
 
-All versions from 23 December 2026, 11:00 (German time): **1.17 to 2.06**.
+All versions from 23 December 2026, 11:00 (German time): **1.17 to 2.07**.
 The newest version is always on the [release page](https://github.com/Flugzeu/cabmate/releases/latest).
+
+## 2.07
+
+- **Driving on after a Zwangsbremsung in Zusi 3**: the train stayed braked when CabMate connected to the levers, or was closed, during a Zwangsbremsung. The brake is now always given back. CabMate also no longer presses Notaus: in most cabs (BR 450, 423, 425 and others) it is a switch that stayed on, with the pantograph down and the power locked.
+- **Scripts on the tablet**: the list is now scrolled by the browser itself.
 
 ## 2.06
 
