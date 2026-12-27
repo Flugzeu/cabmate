@@ -15,7 +15,7 @@ Digital timetable, GSM-R radio, smartphone and lever control for **Train Sim Wor
 ## Install (Windows 10 or 11)
 Everything is in one file, also the voices, the timetables and UE4SS. You need no account, no administrator rights and no other download.
 
-**1.** Close Train Sim World, download **RailoX-CabMate-Setup-1.97.exe** and run it.
+**1.** Close Train Sim World, download **RailoX-CabMate-Setup-2.00.exe** and run it.
 
 **2.** Windows may warn about an unknown publisher. Click **More info**, then **Run anyway**.
 
@@ -56,7 +56,7 @@ No `UE4SS.log` at all: `dwmapi.dll` is missing or a virus scanner removed it. In
 **After a game update the game crashes at start, or you want to remove it:** delete `dwmapi.dll` and the folder `ue4ss` from the game folder. Everything else in CabMate keeps working.
 
 ## Instructor desk
-Call a friend who drives, as Fahrdienstleiter, Betriebszentrale, Zugführer, KiN or Rangierer, and trigger faults on their train. It also works alone. **Instructor**, **I drive: show my key**: the driver gives the key to the friend, who enters it on the same page. You both need version 1.97 or newer.
+Call a friend who drives, as Fahrdienstleiter, Betriebszentrale, Zugführer, KiN or Rangierer, and trigger faults on their train. It also works alone. **Instructor**, **I drive: show my key**: the driver gives the key to the friend, who enters it on the same page. You both need version 2.00 or newer.
 
 New to railways? Open **Drehbuch**, choose a train and press **Load**. The events then come by themselves and the desk tells you what to do and say.
 
@@ -67,7 +67,7 @@ New to railways? Open **Drehbuch**, choose a train and press **Load**. The event
 <img src="images/desk-phone.png" width="400" alt="Smartphone of the Zugführer"> <img src="images/desk-handset.png" width="400" alt="Handset of the Rangierer">
 
 ## Updates
-CabMate looks for a new version at every start and offers it in a blue bar. **Install now** does the rest; your settings stay.
+CabMate loads a new version by itself in the background. A blue bar says when it is ready: **Restart now** installs it at once, otherwise it is installed when you close CabMate. Your settings stay.
 
 ## Manuals
 [English](RailoX-CabMate-Manual-EN.pdf) · [Deutsch](RailoX-CabMate-Handbuch-DE.pdf) · [Timetable symbols](AxisBridge-Timetable-Symbols.pdf)

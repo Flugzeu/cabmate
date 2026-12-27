@@ -1,6 +1,6 @@
 {
- "version": "1.97",
- "url": "https://github.com/Flugzeu/cabmate/releases/download/v1.97/RailoX-CabMate-Setup-1.97.exe",
- "sha256": "2eb471b02da9421d9811409f553bcb6ad97d45be2f8ddd5d7c6350e0cd731ba2",
- "notes": "Rechtes Gleis Coswig - Dresden, km as in the Buchfahrplan, edits shown exactly as typed, new icons."
+ "version": "2.00",
+ "url": "https://github.com/Flugzeu/cabmate/releases/download/v2.00/RailoX-CabMate-Setup-2.00.exe",
+ "sha256": "f6a920dd7a0df98915120bc8dac8b28a0fae39ea202b79935609ab4e4a81ca64",
+ "notes": "RW with Linkes and Rechtes Gleis, La boards A and E, louder ZubCall, S5 and S6 read again, popped-out GSM-R."
 }

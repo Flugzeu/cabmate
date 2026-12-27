@@ -1,7 +1,34 @@
 # Changelog
 
-All versions from 23 December 2026, 11:00 (German time): **1.17 to 1.97**.
+All versions from 23 December 2026, 11:00 (German time): **1.17 to 2.00**.
 The newest version is always on the [release page](https://github.com/Flugzeu/cabmate/releases/latest).
+
+## 2.00
+
+- **RW, Linkes and Rechtes Gleis** (Coswig - Radebeul - Dresden-Neustadt): both tracks are now always on the list, also when stations such as Radebeul Ost are among the stops ahead. The way you tap is the one that is taken, even if the list has changed in the meantime. In Train Sim Classic, RW also shows the other lines that have the train's stops.
+- **La**: the A board (Lf 2) shows where a made-up La or one from the instructor begins, and the E board (Lf 3) where it ends, for four seconds or until you click it. On the PC and on the web page.
+- **Signal halt, Heißläufer, Feste Bremse**: the Fahrdienstleiter only says "Halte vor dem Esig in Kilometer ... an", no longer "mit einer Vollbremsung".
+- **Key for the Zugbegleiter** (hat): the ZubCall sound starts at once and is about as loud as the ringing; before, it came after a second of silence and was hardly to be heard. An instructor hears it as well, instead of the normal ringing.
+
+## 1.99
+
+- **S5 and S6 Rhein-Main** read again from their Ersatzfahrpläne. New: S5 Friedrichsdorf - Frankfurt Süd, S6 Friedberg - Frankfurt Süd and S6 Frankfurt Süd - Friedberg.
+- **S5 Frankfurt Süd - Friedrichsdorf** put right: the speeds from Frankfurt Süd to Ostendstraße and before Galluswarte, missing signals (for example Frankfurt West), the S-Bahn tunnel, and 400 m that were missing at Frankfurt Hbf tief.
+- The S-Bahn lines show the speeds for trains with 140 km/h.
+- Regional and long-distance trains no longer get the S-Bahn line through the tunnel.
+- Importing such an Ersatzfahrplan PDF yourself gives the same result.
+- **Lok key**: only the small symbol in the corner of the display shows, nothing rings, and the other cab just says "Hallo". The key again, R or the handset ends it.
+
+## 1.98
+
+- **Map tab**: the schematic is below the map, and the handle between them changes their share. **+ Event** puts a fault, a call, an SMS and more on the line; it happens by itself when the train passes, without an instructor.
+- **OpenRailwayMap** is shown in its style "Signalling", in the Map tab and on the instructor's desk.
+- **Verminderte Bremshundertstel**: the highest speed of the route and all speeds up to 20 km/h below it are now 5 km/h lower, shown inverted.
+- **Transportleitung**: when you do not know the answer, it says that it will check. In the Settings you choose whether it calls itself Transportleitung or Verkehrsleitung.
+- **GSM-R popped out**: the device and its telephone are on the screen by themselves, without a window around them. The Meldungen appear during a call.
+- **Key 3** calls the ZES, with its own symbol and the announcement that the number is not in service (`sounds/gsmr/zes.wav`).
+- **Lok key** (brackets joined by a bar): calls the other cab at any time, with the Meldung "Wenden". The TRS 6000 has its own symbol for it. It is no longer a key lock.
+- **Updates**: a new version is loaded in the background and installed when you restart or close CabMate.
 
 ## 1.97
 
