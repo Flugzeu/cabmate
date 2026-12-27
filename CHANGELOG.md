@@ -3,6 +3,14 @@
 All versions from 23 December 2026, 11:00 (German time): **1.17 to 2.04**.
 The newest version is always on the [release page](https://github.com/Flugzeu/cabmate/releases/latest).
 
+## 2.05 (not released yet)
+
+- **Instructor Mode:** "La in 2 km" is no longer offered on the desk and in its event menus. The button "La 2 km ahead" on the normal Instructor tab stays.
+- **Scripts:** the lists of routes and trains scroll with the wheel, a finger or the bar at the side. The arrow buttons are gone.
+- **Zwangsbremsung in Zusi 3**: CabMate now takes over the brake of the leading loco and empties the main brake pipe, which does not depend on the levers of the cab. The other ways stay as a reserve. When Zusi's TCP server is not running, a red line at the top says so and what to do.
+- **Train Sim Classic**: a Quick Drive now starts at its real first station (Karlsruhe Hbf instead of Forchheim). CabMate reads the start from the scenario and brings its own list of 5,388 German stations, so it no longer waits for the map server.
+- **TRS 6000**: the keys Anmelden and Abmelden show a box with a straight arrow into it and out of it.
+
 ## 2.04
 
 - **Switch levers off**: every lever has its own switch in the Hardware tab, and "All levers" at the top switches all of them. A lever that is off moves nothing in the sim, for every loco, until you switch it on again. (Zusi 3 reads the levers itself, so the switches do not work there.)

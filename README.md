@@ -284,3 +284,5 @@ Alles mit Bildern: [Installationsanleitung](RailoX-CabMate-Installation-DE.pdf) 
 ## Good to know
 For simulation only, not for real railway operation. RailoX CabMate is a fan project and is not connected to Deutsche Bahn, ÖBB, SBB, Dovetail Games or Zusi.
 Data and licences: [LICENCES.md](LICENCES.md).
+
+Station positions: open data of Deutsche Bahn (CC BY 4.0), from the package [db-stations](https://github.com/derhuerst/db-stations). Schematics and map: © OpenStreetMap contributors (ODbL).
