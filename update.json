@@ -1,6 +1,6 @@
 {
- "version": "2.00",
- "url": "https://github.com/Flugzeu/cabmate/releases/download/v2.00/RailoX-CabMate-Setup-2.00.exe",
- "sha256": "f6a920dd7a0df98915120bc8dac8b28a0fae39ea202b79935609ab4e4a81ca64",
- "notes": "RW with Linkes and Rechtes Gleis, La boards A and E, louder ZubCall, S5 and S6 read again, popped-out GSM-R."
+ "version": "2.01",
+ "url": "https://github.com/Flugzeu/cabmate/releases/download/v2.01/RailoX-CabMate-Setup-2.01.exe",
+ "sha256": "66fe66d1d7cc20652cf17de0056f90b9e9eaca42c5735de4c56ed35458a709f1",
+ "notes": "Own icon for Feste Bremse, the map shows the stops as points, Dresden and Stadt are spoken right."
 }

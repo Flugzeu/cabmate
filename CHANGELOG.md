@@ -1,7 +1,13 @@
 # Changelog
 
-All versions from 23 December 2026, 11:00 (German time): **1.17 to 2.00**.
+All versions from 23 December 2026, 11:00 (German time): **1.17 to 2.01**.
 The newest version is always on the [release page](https://github.com/Flugzeu/cabmate/releases/latest).
+
+## 2.01
+
+- **Feste Bremse** has its own icon: a wheel with a brake block pressed against it. On the instructor's desk, in the schematic and in the bar at the top, on the PC and on the web page.
+- **Map**: the stops are shown as points, without lines between them.
+- **Speech**: Dresden is spoken with a long "e", and "Stadt" as "Schtadt", also in names such as Darmstadt and Dresden-Neustadt.
 
 ## 2.00
 
