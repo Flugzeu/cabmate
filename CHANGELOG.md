@@ -1,7 +1,14 @@
 # Changelog
 
-All versions from 23 December 2026, 11:00 (German time): **1.17 to 2.07**.
+All versions from 23 December 2026, 11:00 (German time): **1.17 to 2.08**.
 The newest version is always on the [release page](https://github.com/Flugzeu/cabmate/releases/latest).
+
+## 2.08
+
+- **Schematics**: finished pictures for 7 Austrian and 2 Swiss routes (Kreuzlingen – Schaffhausen and Erstfeld – Bellinzona), for Heilbronn – Eppingen – Bretten and for 26 more German routes that are driven in Zusi 3. The Map page of the Instructor Mode now also follows the Austrian and Swiss timetables. OpenStreetMap has almost no signals for Switzerland, so these pictures show hardly any.
+- **Scripts (Drehbücher)**: 249 scripts for 73 routes. New are Heilbronn – Bretten, 6 Austrian routes and 26 Zusi routes.
+- **More events in every script**: at least 4 below half an hour, 5 below an hour, 7 above an hour and 10 above two hours. Longer lists scroll while the script runs.
+- **Stations**: the stops of the AVG line Heilbronn – Bretten and about 180 more stations in Germany, Austria and Switzerland are in CabMate's own list, so "stations not found" no longer appears for them.
 
 ## 2.07
 

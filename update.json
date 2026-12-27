@@ -1,6 +1,6 @@
 {
- "version": "2.07",
- "url": "https://github.com/Flugzeu/cabmate/releases/download/v2.07/RailoX-CabMate-Setup-2.07.exe",
- "sha256": "f959576447a76fc0b8161b4bfd85cd9ed68bab342b1f3c0a1637a49a82c0aaa4",
- "notes": "Zusi 3: the train can drive on after a Zwangsbremsung, also in the BR 450. Smoother script list on the tablet."
+ "version": "2.08",
+ "url": "https://github.com/Flugzeu/cabmate/releases/download/v2.08/RailoX-CabMate-Setup-2.08.exe",
+ "sha256": "4a8ae09e8a074c4a144dfbf407068e580398ef7f90e339d43187301b4c8df15b",
+ "notes": "Finished schematics for Austria, Switzerland, Heilbronn – Bretten and 26 Zusi routes. 249 scripts, each with more events."
 }
