@@ -1,6 +1,6 @@
 {
- "version": "1.96",
- "url": "https://github.com/Flugzeu/cabmate/releases/download/v1.96/RailoX-CabMate-Setup-1.96.exe",
- "sha256": "f34d1521f537625c42478a85634d5b067dd20d735010779f355082d07cc25823",
- "notes": "Zwangsbremsung: the yellow mark says the reason again, and what to do is on the info card."
+ "version": "1.97",
+ "url": "https://github.com/Flugzeu/cabmate/releases/download/v1.97/RailoX-CabMate-Setup-1.97.exe",
+ "sha256": "2eb471b02da9421d9811409f553bcb6ad97d45be2f8ddd5d7c6350e0cd731ba2",
+ "notes": "Rechtes Gleis Coswig - Dresden, km as in the Buchfahrplan, edits shown exactly as typed, new icons."
 }

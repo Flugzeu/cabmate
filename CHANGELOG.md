@@ -1,7 +1,19 @@
 # Changelog
 
-All versions from 23 December 2026, 11:00 (German time): **1.17 to 1.96**.
+All versions from 23 December 2026, 11:00 (German time): **1.17 to 1.97**.
 The newest version is always on the [release page](https://github.com/Flugzeu/cabmate/releases/latest).
+
+## 1.97
+
+- **Timetable km**: a station where the km changes has the km of the line you arrive on, as in the printed Buchfahrplan (Priestewitz 4,5, then 84,7). The jumps around Coswig are put right as well.
+- **Edit mode**: the km in "Edit line" is the one the timetable shows, and the km you type is shown exactly as typed. Older edits are shown as you typed them, too. "Add signal / ¥" also works with the km of the timetable.
+- **RW**: Rechtes Gleis between Coswig, Radebeul and Dresden-Neustadt, in both directions, next to Linkes Gleis. Towards Coswig the km go back to 32 - 34 behind Radebeul Nord, as on the EBuLa.
+- **Icons**: new station, new ¥ and new El signals (all square), on Windows and on the web.
+- **Zusi**: the ¥ of the switch areas is there.
+- **Fahrdienstleiter**: he uses the names and km that you have edited.
+- **Feste Bremse and Heißläufer**: once you have said that the train need not be examined, the Halt and the fault go away on their own, also when the call is already over.
+- **Nothaltauftrag for another train**: there is nothing to do for you any more, so no info card comes up.
+- **Buchfahrplan PDF**: four timetables with Rechtes Gleis (6019 to 6022).
 
 ## 1.96
 
