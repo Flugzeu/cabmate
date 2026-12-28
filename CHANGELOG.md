@@ -1,7 +1,13 @@
 # Changelog
 
-All versions from 23 December 2026, 11:00 (German time): **1.17 to 2.09**.
+All versions from 23 December 2026, 11:00 (German time): **1.17 to 2.10**.
 The newest version is always on the [release page](https://github.com/Flugzeu/cabmate/releases/latest).
+
+## 2.10
+
+- **Scripts without an instructor**: at the desk, next to "Load", there is now "Drive alone" ("Allein fahren"). The desk closes and everything in the script happens by itself at its place on the line. CabMate calls, answers and sends the Befehl of the script, as it does with random events. No other random events come meanwhile. The page Instructor shows that a script runs, and ends it.
+- **Refuelling alone**: where a script ends with refuelling, the Transportleitung (TP) calls during the journey and says so.
+- **Radio**: after a call, the next one now also comes while the GSM-R page is not open. Before, it could wait until the page was opened again.
 
 ## 2.09
 

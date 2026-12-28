@@ -1,6 +1,6 @@
 {
- "version": "2.09",
- "url": "https://github.com/Flugzeu/cabmate/releases/download/v2.09/RailoX-CabMate-Setup-2.09.exe",
- "sha256": "98d72472d553e2d003164ce93fab923ec9fca2bba51bd08ba936b8e80bc607ea",
- "notes": "Shunting to the fuel point and back: new message to the pointsman. The script Miltenberg – Aschaffenburg refuels after the arrival."
+ "version": "2.10",
+ "url": "https://github.com/Flugzeu/cabmate/releases/download/v2.10/RailoX-CabMate-Setup-2.10.exe",
+ "sha256": "0b33e390a589fd21aac3fed0fae91f0cb95abc90deb03f287b076f125b88e7a4",
+ "notes": "Drive any script without an instructor: \"Drive alone\" at the desk. Calls now also come while the GSM-R page is closed."
 }

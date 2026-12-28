@@ -45,7 +45,7 @@ The program can be set to English or German. The voices speak German, as on the 
 ## Install
 Everything is in one file: the program, the voices, the timetables, UE4SS and the mod. You need Windows 10 or 11, no account, no administrator rights and no other download. The [installation guide](RailoX-CabMate-Installation-EN.pdf) (12 pages) shows every step, and also what to do if something does not work.
 
-**1.** Close Train Sim World. Download **RailoX-CabMate-Setup-2.09.exe** from the [latest release](https://github.com/Flugzeu/cabmate/releases/latest) and start it.
+**1.** Close Train Sim World. Download **RailoX-CabMate-Setup-2.10.exe** from the [latest release](https://github.com/Flugzeu/cabmate/releases/latest) and start it.
 
 **2.** Windows may warn about an unknown publisher, because the installer has no paid signature. Click **More info**, then **Run anyway**.
 
@@ -184,7 +184,7 @@ The key works once. Everything goes through the free server [ntfy.sh](https://nt
 | <img src="images/desk-stop.jpg" width="430"> | **Emergency stop.** With an order, without one, for another section, for another train, or only a test. The driver has to work out whether it is meant for them. |
 | <img src="images/desk-order.jpg" width="430"> | **Order.** Write a digital Befehl: run slowly, run on sight, pass a signal, protect a level crossing, use the opposite track. The driver gives the location, you confirm it. |
 | <img src="images/desk-sms.jpg" width="430"> | **SMS.** Short messages to the radio: track change, departure delayed, connection waits. |
-| <img src="images/desk-script.jpg" width="430"> | **Script.** 249 ready-made drives for 67 German and 6 Austrian routes. Search or choose the route, then the train, and press Load. The events come by themselves at the right place, and the page tells you what to do and say. |
+| <img src="images/desk-script.jpg" width="430"> | **Script.** 249 ready-made drives for 67 German and 6 Austrian routes. Search or choose the route, then the train, and press Load. The events come by themselves at the right place, and the page tells you what to do and say. Without a friend, press Drive alone: CabMate then plays everyone else. |
 
 ### Schematic and map
 The upper part of **Main** shows the line as in a signal box, with tracks, signals and the train. Right click on the line or on a signal (on a tablet, hold it) to prepare something for the moment the train gets there: a fault, a call, an SMS or an emergency stop.
