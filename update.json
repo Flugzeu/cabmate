@@ -1,6 +1,6 @@
 {
- "version": "2.08",
- "url": "https://github.com/Flugzeu/cabmate/releases/download/v2.08/RailoX-CabMate-Setup-2.08.exe",
- "sha256": "4a8ae09e8a074c4a144dfbf407068e580398ef7f90e339d43187301b4c8df15b",
- "notes": "Finished schematics for Austria, Switzerland, Heilbronn – Bretten and 26 Zusi routes. 249 scripts, each with more events."
+ "version": "2.09",
+ "url": "https://github.com/Flugzeu/cabmate/releases/download/v2.09/RailoX-CabMate-Setup-2.09.exe",
+ "sha256": "98d72472d553e2d003164ce93fab923ec9fca2bba51bd08ba936b8e80bc607ea",
+ "notes": "Shunting to the fuel point and back: new message to the pointsman. The script Miltenberg – Aschaffenburg refuels after the arrival."
 }

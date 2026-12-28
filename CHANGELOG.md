@@ -1,7 +1,13 @@
 # Changelog
 
-All versions from 23 December 2026, 11:00 (German time): **1.17 to 2.08**.
+All versions from 23 December 2026, 11:00 (German time): **1.17 to 2.09**.
 The newest version is always on the [release page](https://github.com/Flugzeu/cabmate/releases/latest).
+
+## 2.09
+
+- **Shunting to the fuel point**: the message "Rangieren" has a third choice, "Tanken". The driver calls the pointsman (Weichenwärter): "in Gleis 5, Rangierbereit zur Tankstelle", or "an der Tankstelle, Rangierbereit nach Gleis 5" for the way back. The pointsman repeats it and says "Der Fahrweg wird eingestellt. Geht gleich los!". It works with an instructor and alone, on every route.
+- **Calling the pointsman**: "Weichenwärter" in the GSM-R (key 5, Zielwahl) now also offers the Rangieren message without an instructor. Before, only the number 1351 did.
+- **Script RB 88 Miltenberg – Aschaffenburg**: after the arrival in Aschaffenburg the railcar shunts to the fuel point, refuels and shunts back. If you do not want that, go straight to the last step.
 
 ## 2.08
 
